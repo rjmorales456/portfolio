@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+    padding: 5px;
+}
+
+body {
+    background: #230808;
+    background-image: linear-gradient(to bottom, #000000, #1a1a1a, #2d2d2d, #414141, #575757);
+    display: flex;
+    font-family: "Open Sans", sans-serif;
+    min-height: 100vh;
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-direction:column;
+
+}
+
+/* Header Section*/
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 40px 80px;
+  min-height: 90vh; /* if you want it to cover most of the viewport */
+  box-sizing: border-box;
+  position: relative;
+}
+
+/*Profile Image*/
+.profile-image{
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px white;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+/*Fonts*/
+.montserrat-header {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+  font-size: 60px;
+  margin-bottom: 10px;
+}
+
+.subtext-header {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.subtext {
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0 auto;
+  max-width: 500px;
+}
+
+.navbar {
+  position: absolute;
+  top: 20px;
+  right: 50px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  font-size: 28px;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: red;
+}
+
+.vertical-line{
+  height: 300px;
+  border-left: 2px solid white;
+  margin-right: 40px;
+}
+
+.horizontal-line{
+  width: 100%;
+  max-width: 1100px;
+  height: 2px;
+  background-color: white;
+  margin: -150px auto 20px auto;
+  border-radius: 2px;
+}
+
+/*About Section*/
+.about-section {
+  margin-top: 50px;
+}
+
+.about-header{
+  font-family: "Montserrat", sans-serif;
+  font-size: 48px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid white;
+  display: inline-block;
+  padding-bottom: 10px;
+}
+
